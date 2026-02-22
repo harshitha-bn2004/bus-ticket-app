@@ -1,0 +1,17 @@
+.container {
+  background-color: #0c6585;
+  padding: 40px;  
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 8px;
+}
+
+.search-box button {
+  padding: 8px 12px;
+}
